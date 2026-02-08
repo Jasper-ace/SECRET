@@ -17,20 +17,47 @@
     <div class="container">
         <div class="heart-bg"></div>
         <div class="content">
+            <div class="photo-frame">
+                <!-- Replace src with her actual picture! -->
+                <img src="3feb897f-1b11-4739-86ae-df62bea32eca.jpg" alt="Myca" id="mycaPhoto">
+            </div>
             <h1 class="title">Myca, Baby...</h1>
-            <p class="subtitle">Will you be my Valentine?</p>
+            <p class="subtitle" id="typewriter"></p>
             <div class="buttons">
                 <button id="yesBtn" class="btn yes-btn">YES ❤️</button>
                 <button id="noBtn" class="btn no-btn">NO</button>
             </div>
+
+            <div class="timer-container">
+                <p>Time until Valentine's Day:</p>
+                <div id="countdown">00d 00h 00m 00s</div>
+            </div>
         </div>
+
+
 
         <div id="success" class="hidden">
             <h1>THANK YOU! 💖</h1>
             <p>I love you more than you'll ever know! 🌹</p>
             <div class="bears">🐻💕</div>
+
+            <button id="giftBtn" class="btn gift-btn">Open your gift 🎁</button>
+            <div id="giftContainer" class="gift-container hidden">
+                <div class="slideshow-box">
+                    <img id="slideshowImg" src="slideshow/1772535e-1699-4c0d-92bd-e3dd84d8de38.jpg" alt="Memory Lane"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x300/ffecf0/ff4757?text=Add+Images+1-50.jpg';">
+                </div>
+                <p class="gift-message">Our Beautiful Memories! ❤️📸</p>
+                <p style="font-size: 0.8rem; opacity: 0.7; color: white;">(Enjoy the show!)</p>
+            </div>
         </div>
     </div>
+    <!-- 
+        Optional: Background Music
+        <audio id="bgMusic" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+    -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <script src="script.js"></script>
 </body>
